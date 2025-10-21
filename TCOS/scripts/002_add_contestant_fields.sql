@@ -1,0 +1,5 @@
+-- Add new fields to contestants table
+ALTER TABLE public.contestants
+ADD COLUMN IF NOT EXISTS student_id TEXT NOT NULL DEFAULT '',
+ADD COLUMN IF NOT EXISTS course TEXT NOT NULL DEFAULT '',
+ADD COLUMN IF NOT EXISTS campus TEXT NOT NULL DEFAULT '';
